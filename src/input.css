@@ -1,0 +1,19 @@
+@import "tailwindcss";
+nav a{
+    @apply space-x-5 
+}
+#head:hover{
+    @apply text-orange-500 font-bold cursor-pointer
+}
+#dive{
+    @apply border border-stone-100 p-3 bg-white rounded-xl
+}
+#dive h1{
+    @apply font-bold
+}
+#foot h1{
+    @apply font-bold text-white 
+}
+#foot li{
+    @apply text-white 
+}
